@@ -27,9 +27,9 @@ today_string = current_time_ist.strftime('%Y_%m_%d')
 def snowpark_basic_auth() -> Session:
     connection_parameters = {
        "ACCOUNT":"NESFNXW-EX03761",
-       "region":"<india>",
+       "region":"",
         "USER":"ALIASIFNA250@GMAIL.COM",
-        "PASSWORD":"",
+        "PASSWORD":"SecAuth@0789456123",
         "ROLE":"SYSADMIN",
         "DATABASE":"dev_db",
         "SCHEMA":"stage_sch",
