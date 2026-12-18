@@ -29,7 +29,7 @@ def snowpark_basic_auth() -> Session:
        "ACCOUNT":"NESFNXW-EX03761",
        "region":"",
         "USER":"ALIASIFNA250@GMAIL.COM",
-        "PASSWORD":"SecAuth@0789456123",
+        "PASSWORD":"aNBxx6EY2Baq9fh",
         "ROLE":"SYSADMIN",
         "DATABASE":"dev_db",
         "SCHEMA":"stage_sch",
